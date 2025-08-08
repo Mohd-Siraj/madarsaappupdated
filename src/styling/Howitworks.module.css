@@ -1,0 +1,216 @@
+.outerContainer {
+  display: flex;
+  /* flex-direction: row; */
+}
+
+.howitworks {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  /* flex-wrap: wrap; */
+}
+
+.work {
+  color: #292108;
+  font-weight: 700;
+  font-size: 24px;
+  font-family: Bricolage Grotesque;
+}
+
+.subHeading {
+  color: #737373;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  order: 3;
+}
+
+.tutor {
+  font-weight: 600;
+  font-size: 12px;
+  color: #737373;
+}
+
+.btn {
+  background: linear-gradient(to top, #6d2dd3, #a781e5);
+  color: white;
+  border-radius: 12px;
+  border: none;
+  padding: 10px 20px;
+}
+.instructions {
+  padding: 40px;
+  gap: 20px;
+  order: 2;
+}
+.instructInner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ins {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  max-width: 40px;
+  min-height: 40px;
+  max-height: 40px;
+  background-color: #f9f6ff;
+  border-radius: 10px;
+  flex-shrink: 0;
+  /* prevent shrinking in flex layouts */
+}
+.tap {
+  color: var(--Tokens-Heading-main, #171717);
+  font-family: "Bricolage Grotesque";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 150%;
+  /* 24px */
+}
+.share {
+  color: var(--Tokens-Sub-heading, #737373);
+  font-family: Manrope;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 22px;
+  text-wrap: wrap;
+  /* 157.143% */
+}
+.headingBlock {
+  order: 1;
+}
+
+.outerContainer {
+  margin-bottom: 2rem;
+  /* mb-8 */
+}
+
+/* Desktop layout */
+.howitworks {
+  display: flex;
+  /* grid-template-rows: 1fr 1fr; */
+  gap: 2rem;
+  /* gap-8 */
+}
+
+.headingBlock {
+  display: flex;
+  flex-direction: column;
+  padding: 40px 40px 0 40px;
+  /* justify-content: space-between; */
+}
+
+.mobileOnly {
+  display: none;
+}
+
+/* .desktopOnly {
+  display: block;
+} */
+
+@media (max-width: 480px) {
+  .mobileOnly {
+    display: block;
+  }
+
+  .desktopOnly {
+    display: none;
+  }
+}
+
+.work {
+  font-size: 1.5rem;
+  /* text-2xl */
+  font-weight: bold;
+  color: #1f2937;
+  /* text-gray-800 */
+  margin-bottom: 1rem;
+  /* mb-4 */
+}
+
+.subHeading {
+  color: #4b5563;
+  /* text-gray-600 */
+  margin-bottom: 1.5rem;
+  /* mb-6 */
+  line-height: 1.625;
+  /* leading-relaxed */
+}
+
+.contact {
+  width: 100%;
+}
+
+.tutor {
+  text-align: center;
+  font-size: 0.875rem;
+  /* text-sm */
+  color: #6b7280;
+  /* text-gray-500 */
+  margin-bottom: 1rem;
+  /* mb-4 */
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(to top, #6d2dd3, #a781e5);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+.instructions {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  /* space-y-6 */
+}
+
+.tap {
+  font-weight: 600;
+  color: #1f2937;
+  /* text-gray-800 */
+  margin-bottom: 0.5rem;
+  /* mb-2 */
+}
+
+.share {
+  color: #4b5563;
+  /* text-gray-600 */
+  font-size: 0.875rem;
+  /* text-sm */
+  line-height: 1.625;
+  /* leading-relaxed */
+}
+
+/* Mobile layout */
+@media (max-width: 480px) {
+  /* .howitworks {
+        grid-template-columns: 1fr;
+    } */
+
+  /* Ensure mobile order: heading → steps → contact */
+  .headingBlock {
+    order: 1;
+  }
+
+  .instructions {
+    order: 2;
+  }
+
+  .contact {
+    order: 3;
+  }
+}

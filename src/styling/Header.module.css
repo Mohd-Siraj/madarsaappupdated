@@ -1,0 +1,31 @@
+.tab {
+    padding: 8px 12px;
+    border-bottom: 2px solid transparent;
+    text-decoration: none;
+    margin-right: 10px;
+    transition: all 0.2s ease;
+    color: #6b7280;
+    /* gray-500 */
+}
+
+.tab:hover {
+    color: #374151;
+    /* gray-700 */
+    border-color: #d1d5db;
+    /* gray-300 */
+}
+
+.tab-active {
+    color: #9333ea;
+    /* purple-600 */
+    background-color: #f3e8ff;
+    /* purple-100 */
+    border-color: #8b5cf6;
+    /* purple-500 */
+}
+.container{
+    display: flex;
+    justify-content: center;
+    overflow-x: auto;
+    scrollbar-width: none;
+}

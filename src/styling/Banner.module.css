@@ -1,0 +1,43 @@
+
+
+.imageContainer {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 24.51px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+.outerContainer{
+    background-color: #FEFAEC;
+    /* position: absolute; */
+}
+
+.title {
+    color: #564616;
+    font-weight: 700;
+    padding: 20px 30px;
+}
+
+.imageResize {
+    width: 194.75px;
+    height: 194.75px;
+    /* border-radius: 50%; */
+    /* background-image: none; */
+}
+.footer{
+    color: #564616;
+    display: flex;
+    justify-content: space-between;
+    padding: 24px 40px;
+    /* height: auto; */
+    /* flex-wrap: wrap; */
+}
+.textLower{
+    font-family: Manrope;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 16px;
+    line-height: 24px;
+    flex-wrap: wrap;
+}
